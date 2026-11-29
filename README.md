@@ -106,6 +106,8 @@ See [Contributing](https://github.com/zefanja/awesome-opensource-school/blob/mas
   - [OpenBoard](http://openboard.ch/index.en.html) - interactive whiteboard for schools and universities
 
 
+
+- [Whiteboard AI Tutor](https://github.com/molly554/whiteboard-ai-tutor) - MIT-licensed player for recorded AI-generated visual explanations and an inspectable model benchmark; not a hosted live tutoring service, and new lessons need API keys.
 ## Server
 - **Classroom Management Software (CMS)**
   - [Epoptes](https://sites.google.com/a/epoptes.org/www/) - classroom monitor
