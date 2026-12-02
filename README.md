@@ -104,6 +104,7 @@ See [Contributing](https://github.com/zefanja/awesome-opensource-school/blob/mas
   - [Scribus](https://www.scribus.net/) - Desktop publishing
 - **Other**
   - [OpenBoard](http://openboard.ch/index.en.html) - interactive whiteboard for schools and universities
+  - [AnswerOnCue](https://github.com/r-hural/Answer-On-Cue) - Oral exam practice for Windows: questions from your own notes, spoken answers within a time limit, AI feedback on content and delivery
 
 
 ## Server
