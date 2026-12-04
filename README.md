@@ -104,6 +104,7 @@ See [Contributing](https://github.com/zefanja/awesome-opensource-school/blob/mas
   - [Scribus](https://www.scribus.net/) - Desktop publishing
 - **Other**
   - [OpenBoard](http://openboard.ch/index.en.html) - interactive whiteboard for schools and universities
+  - [PickerSpin embed](https://github.com/artech1986/pickerspin-embed) - MIT-licensed spinning wheel for picking a random student or group; a single static HTML file with no ads, cookies or tracking
 
 
 ## Server
