@@ -45,6 +45,7 @@ See [Contributing](https://github.com/zefanja/awesome-opensource-school/blob/mas
   - [OpenStreetMap](https://www.openstreetmap.org/) - Open data world map
   - [KGeography](https://www.kde.org/applications/education/kgeography/) - KDE geography trainer
   - [Marble](https://www.kde.org/applications/education/marble/) - Globe
+  - [Open Blank World Maps](https://github.com/world-geography/open-blank-world-maps) - 18 CC BY 4.0 printable blank political maps and numbered teacher answer keys (144 SVGs and US Letter/A4 vector PDFs), paired with an open 195-country Anki deck and free browser-based classroom map quizzes
 - **Science**
   - [LabPlot](https://www.kde.org/applications/education/labplot/) - Science data plotter
   - [KStars](https://www.kde.org/applications/education/kstars/) - Planetarium
