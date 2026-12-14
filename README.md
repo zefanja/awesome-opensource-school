@@ -22,6 +22,7 @@ See [Contributing](https://github.com/zefanja/awesome-opensource-school/blob/mas
   - [bambam](https://github.com/porridge/bambam) - Tool for introducting computers to children aged 1 to 3
   - [GCompris](https://gcompris.net) - educational software suite for children aged 2 to 10
   - [KLettres](https://www.kde.org/applications/education/klettres/) - Learn the alphabet
+  - [Play Color by Number](https://playcolorbynumber.com/) - Free zero-upload browser studio for classroom color-by-number, math coloring, and printable name-tracing worksheets ([MIT palette & vector core](https://github.com/soler-yang/color-by-number-palette))
 - **Language**
   - **English**
     - [Articulate](https://www.kde.org/applications/education/artikulate/) - KDE Pronunciation Trainer
