@@ -74,6 +74,7 @@ See [Contributing](https://github.com/zefanja/awesome-opensource-school/blob/mas
     - [FontForge](https://fontforge.github.io/) - Font editor
     - [darktable](https://www.darktable.org/) - Photography workflow editor
     - [RenPy](https://www.renpy.org) - visual novel editor
+    - [TrueDraft CAD](https://www.truedraftcad.com) - Free open-source browser 2D/3D architectural floor plan and CAD editor (GNU AGPL-3.0)
 - **Typing**
   - [KTouch](https://www.kde.org/applications/education/ktouch/) - KDE typing tutor
   - [Klavaro](http://klavaro.sourceforge.net/) - Typing tutor
