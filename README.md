@@ -52,6 +52,8 @@ See [Contributing](https://github.com/zefanja/awesome-opensource-school/blob/mas
   - [Kalzium](https://www.kde.org/applications/education/kalzium/) - KDE periodic table of elements
 - **Physics**
   - [Step](https://www.kde.org/applications/education/step/) - Interactive physical simulator
+- **Chess**
+  - [8th Rank](https://8thrank.app) - Chess lessons, puzzles and games against Stockfish that work offline, plus live classes where students join the teacher's shared board with a code
 - **Audio / Video / Graphics**
   - **Audio**
     - [Minuet](https://www.kde.org/applications/education/minuet/) - Music education software
