@@ -18,6 +18,8 @@ See [Contributing](https://github.com/zefanja/awesome-opensource-school/blob/mas
 
 
 ## Classroom
+- **Assessment**
+  - [Paper Blueprint / ExamLens](https://github.com/mitaliudani/paper-blueprint) - Open-source offline question-paper planning and answer-key auditing for teachers.
 - **Preschool / Elementary**
   - [bambam](https://github.com/porridge/bambam) - Tool for introducting computers to children aged 1 to 3
   - [GCompris](https://gcompris.net) - educational software suite for children aged 2 to 10
