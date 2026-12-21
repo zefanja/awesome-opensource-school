@@ -106,6 +106,8 @@ See [Contributing](https://github.com/zefanja/awesome-opensource-school/blob/mas
   - [OpenBoard](http://openboard.ch/index.en.html) - interactive whiteboard for schools and universities
 
 
+
+- [Lynote AI Study Agent](https://github.com/lynote-ai/ai-study-agent) - MIT-licensed tutor skill and self-hosted study-path app with source quotes, quizzes and permission-gated actions; own-material generation needs model API keys.
 ## Server
 - **Classroom Management Software (CMS)**
   - [Epoptes](https://sites.google.com/a/epoptes.org/www/) - classroom monitor
