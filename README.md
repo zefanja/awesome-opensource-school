@@ -110,6 +110,7 @@ See [Contributing](https://github.com/zefanja/awesome-opensource-school/blob/mas
 - **Classroom Management Software (CMS)**
   - [Epoptes](https://sites.google.com/a/epoptes.org/www/) - classroom monitor
   - [Veyon](https://veyon.io/) - classroom monitor
+  - [OrbitClass](https://github.com/yingyangzhang459003-maker/orbitclass) - Self-hosted 16:9 classroom TV OS and study-hall display with focus timers, 4-light homework checkoffs, and privacy-masked seating (AGPL-3.0, SQLite + Docker)
   - [HPI-Schulcloud](https://github.com/hpi-schul-cloud) - Technical basis for teachers and pupils to be able to use modern digital teaching and learning content via any device in any subject without any special prior technical knowledge. 
 - **Other**
  - [Vates VMS](https://vates.tech/) - A complete, fully open-source virtualization stack combining the XCP-ng hypervisor and Xen Orchestra management engine, perfect for hosting school backend applications, virtual labs, and automated student backups.
