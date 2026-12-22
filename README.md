@@ -60,6 +60,7 @@ See [Contributing](https://github.com/zefanja/awesome-opensource-school/blob/mas
     - [Audacity](https://www.audacityteam.org/) - Free, open source, cross-platform audio software
     - [Ardour](http://ardour.org/) - Digital Audio Workstation (DAW)
     - [LMMS](https://lmms.io) - looping track editor
+    - [FireVoice](https://firevoice.fabwaseem.com) - Read text aloud and dictate into any app, on your own computer
     - [Mixxx](http://www.mixxx.org) - DJ software
   - **Video**
     - [Kdenlive](http://www.kdenlive.org/) - multitrack video editor
