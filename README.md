@@ -48,6 +48,7 @@ See [Contributing](https://github.com/zefanja/awesome-opensource-school/blob/mas
 - **Science**
   - [LabPlot](https://www.kde.org/applications/education/labplot/) - Science data plotter
   - [KStars](https://www.kde.org/applications/education/kstars/) - Planetarium
+  - [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) - Open multilingual clinical skills, methodology docs (CC-BY-4.0), 60 browser-private calculators, and 52 health quizzes for health education.
 - **Chemistry**
   - [Kalzium](https://www.kde.org/applications/education/kalzium/) - KDE periodic table of elements
 - **Physics**
