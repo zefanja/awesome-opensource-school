@@ -88,6 +88,7 @@ See [Contributing](https://github.com/zefanja/awesome-opensource-school/blob/mas
   - [Pygame](https://www.pygame.org/) - Python module for creating games
   - [Processing](https://processing.org/) - Easy to learn programming language for artists
   - [Octave](https://www.gnu.org/software/octave/) - Scientific programming language
+  - [pyScratch](https://github.com/Figarist/pyScratch) - Browser editor that converts between Scratch 3.0 projects and Python-like code
 - **Operating Systems**    
   - [GalliumOS](https://galliumos.org/) - Chromebook alternative operating system based on Ubuntu
   - [Ubuntu Studio](https://ubuntustudio.org/) - live distribution for sampling Audio/Video tools
