@@ -125,3 +125,4 @@ See [Contributing](https://github.com/zefanja/awesome-opensource-school/blob/mas
 - Make sure to have a look at [awesome sysadmin](https://github.com/n1trux/awesome-sysadmin), too. There are many many tools, that are helpful in a school like automation, backup, monitoring etc.
 
 * [Remove audio from video](https://remove-audio.com) - Free, browser-based audio remover. Local processing via WebAssembly. No signup, no watermarks. Batch up to 20 clips.
+* [ada-title-ii-pdf-audit-cli (CivicReflow)](https://github.com/ww1049282751/ada-title-ii-pdf-audit-cli) - Free, MIT-licensed zero-dependency CLI and browser-local tool for schools to pre-check PDF/UA accessibility structure (`/StructTreeRoot`, language/title metadata, missing figure alt text, headings, and tables) with zero file uploads.
